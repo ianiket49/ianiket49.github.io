@@ -2,7 +2,7 @@
   EDIT THIS FILE to add your real research papers and contact email.
   For each paper, place its PDF in the papers folder and set pdf to that path.
 */
-const authorEmail = "your-email@example.com";
+const authorEmail = "aniketvishwasrao7@gmail.com";
 
 const papers = [
   {
