@@ -7,19 +7,11 @@ const authorEmail = "your-email@example.com";
 const papers = [
   {
     title: "Explainable Machine Learning-Based Student Academic Performance Prediction",
-    topic: "Machine Learning",
+    topic: "Explainable AI / Educational Data Mining",
     year: "2026",
-    description: "A research project exploring explainable machine learning methods for predicting student academic performance. Replace this summary with the abstract from your final paper.",
-    status: "Project / manuscript",
-    pdf: "" // Example: "papers/student-performance-prediction.pdf"
-  },
-  {
-    title: "Add your next research paper title",
-    topic: "Cybersecurity",
-    year: "2026",
-    description: "Add a short, accurate summary of your research, including the problem, approach and key contribution.",
-    status: "In progress",
-    pdf: ""
+    description: "A conceptual research framework combining supervised machine learning with SHAP and LIME explanations to support understandable student-performance analysis. This draft proposes a workflow and evaluation plan; it does not claim completed model training or experimental accuracy results.",
+    status: "Research paper draft",
+    pdf: "student-performance-prediction.pdf"
   }
 ];
 
